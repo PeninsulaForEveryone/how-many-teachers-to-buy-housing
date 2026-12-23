@@ -1,0 +1,30 @@
+name: Refresh prices and mortgage rate
+
+on:
+  schedule:
+    - cron: '0 10 20 * *'   # monthly, after Zillow's mid-month release
+  workflow_dispatch:
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: make data
+      - run: make test
+      - run: pip install Pillow && make card
+      - name: Commit updated data
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs/data docs/img.png
+          git diff --cached --quiet || git commit -m "chore: refresh data $(date -u +%Y-%m-%d)"
+          git push

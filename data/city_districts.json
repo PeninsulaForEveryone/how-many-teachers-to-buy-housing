@@ -1,0 +1,274 @@
+{
+ "Atherton": {
+  "Las Lomitas Elementary": {
+   "of_city": 0.1921,
+   "of_district": 0.1182
+  },
+  "Menlo Park City Elementary": {
+   "of_city": 0.6055,
+   "of_district": 0.1553
+  },
+  "Redwood City Elementary": {
+   "of_city": 0.2024,
+   "of_district": 0.0145
+  },
+  "Sequoia Union High": {
+   "of_city": 1.0,
+   "of_district": 0.0276
+  }
+ },
+ "Belmont": {
+  "Belmont-Redwood Shores Elementary": {
+   "of_city": 1.0,
+   "of_district": 0.6295
+  },
+  "Sequoia Union High": {
+   "of_city": 1.0,
+   "of_district": 0.1088
+  }
+ },
+ "Brisbane": {
+  "Brisbane Elementary": {
+   "of_city": 0.9926,
+   "of_district": 0.5388
+  },
+  "Jefferson Union High": {
+   "of_city": 1.0,
+   "of_district": 0.0338
+  }
+ },
+ "Burlingame": {
+  "Burlingame Elementary": {
+   "of_city": 1.0,
+   "of_district": 0.9611
+  },
+  "San Mateo Union High": {
+   "of_city": 1.0,
+   "of_district": 0.1256
+  }
+ },
+ "Colma": {
+  "Jefferson Elementary": {
+   "of_city": 0.8461,
+   "of_district": 0.0141
+  },
+  "Jefferson Union High": {
+   "of_city": 0.8461,
+   "of_district": 0.0089
+  },
+  "South San Francisco Unified": {
+   "of_city": 0.1539,
+   "of_district": 0.0029
+  }
+ },
+ "Daly City": {
+  "Bayshore Elementary": {
+   "of_city": 0.0567,
+   "of_district": 0.994
+  },
+  "Brisbane Elementary": {
+   "of_city": 0.0352,
+   "of_district": 0.413
+  },
+  "Jefferson Elementary": {
+   "of_city": 0.7837,
+   "of_district": 0.9091
+  },
+  "Jefferson Union High": {
+   "of_city": 0.8756,
+   "of_district": 0.6408
+  },
+  "South San Francisco Unified": {
+   "of_city": 0.1244,
+   "of_district": 0.1613
+  }
+ },
+ "East Palo Alto": {
+  "Ravenswood City Elementary": {
+   "of_city": 1.0,
+   "of_district": 0.8274
+  },
+  "Sequoia Union High": {
+   "of_city": 1.0,
+   "of_district": 0.1153
+  }
+ },
+ "Foster City": {
+  "San Mateo-Foster City Elementary": {
+   "of_city": 1.0,
+   "of_district": 0.2406
+  },
+  "San Mateo Union High": {
+   "of_city": 1.0,
+   "of_district": 0.1353
+  }
+ },
+ "Half Moon Bay": {
+  "Cabrillo Unified": {
+   "of_city": 1.0,
+   "of_district": 0.4514
+  }
+ },
+ "Hillsborough": {
+  "Hillsborough City Elementary": {
+   "of_city": 0.9969,
+   "of_district": 0.9982
+  },
+  "San Mateo Union High": {
+   "of_city": 1.0,
+   "of_district": 0.0456
+  }
+ },
+ "Menlo Park": {
+  "Las Lomitas Elementary": {
+   "of_city": 0.1297,
+   "of_district": 0.375
+  },
+  "Menlo Park City Elementary": {
+   "of_city": 0.6647,
+   "of_district": 0.8011
+  },
+  "Ravenswood City Elementary": {
+   "of_city": 0.1855,
+   "of_district": 0.1726
+  },
+  "Redwood City Elementary": {
+   "of_city": 0.0202,
+   "of_district": 0.0068
+  },
+  "Sequoia Union High": {
+   "of_city": 1.0,
+   "of_district": 0.1297
+  }
+ },
+ "Millbrae": {
+  "Millbrae Elementary": {
+   "of_city": 1.0,
+   "of_district": 0.8875
+  },
+  "San Mateo Union High": {
+   "of_city": 1.0,
+   "of_district": 0.0929
+  }
+ },
+ "Pacifica": {
+  "Jefferson Elementary": {
+   "of_city": 0.0248,
+   "of_district": 0.0106
+  },
+  "Pacifica": {
+   "of_city": 0.9752,
+   "of_district": 0.992
+  },
+  "Jefferson Union High": {
+   "of_city": 1.0,
+   "of_district": 0.2696
+  }
+ },
+ "Portola Valley": {
+  "Portola Valley Elementary": {
+   "of_city": 1.0,
+   "of_district": 0.6696
+  },
+  "Sequoia Union High": {
+   "of_city": 1.0,
+   "of_district": 0.0171
+  }
+ },
+ "Redwood City": {
+  "Belmont-Redwood Shores Elementary": {
+   "of_city": 0.1515,
+   "of_district": 0.2838
+  },
+  "Redwood City Elementary": {
+   "of_city": 0.8483,
+   "of_district": 0.7102
+  },
+  "Sequoia Union High": {
+   "of_city": 1.0,
+   "of_district": 0.3236
+  }
+ },
+ "San Bruno": {
+  "Millbrae Elementary": {
+   "of_city": 0.0669,
+   "of_district": 0.1124
+  },
+  "San Bruno Park Elementary": {
+   "of_city": 0.894,
+   "of_district": 1.0
+  },
+  "San Mateo Union High": {
+   "of_city": 0.9609,
+   "of_district": 0.1688
+  },
+  "South San Francisco Unified": {
+   "of_city": 0.0391,
+   "of_district": 0.0212
+  }
+ },
+ "San Carlos": {
+  "Belmont-Redwood Shores Elementary": {
+   "of_city": 0.0201,
+   "of_district": 0.0138
+  },
+  "Redwood City Elementary": {
+   "of_city": 0.064,
+   "of_district": 0.0195
+  },
+  "San Carlos Elementary": {
+   "of_city": 0.9159,
+   "of_district": 0.9719
+  },
+  "Sequoia Union High": {
+   "of_city": 1.0,
+   "of_district": 0.1179
+  }
+ },
+ "San Mateo": {
+  "Belmont-Redwood Shores Elementary": {
+   "of_city": 0.0289,
+   "of_district": 0.0678
+  },
+  "San Mateo-Foster City Elementary": {
+   "of_city": 0.9709,
+   "of_district": 0.7302
+  },
+  "San Mateo Union High": {
+   "of_city": 0.9711,
+   "of_district": 0.4106
+  },
+  "Sequoia Union High": {
+   "of_city": 0.0289,
+   "of_district": 0.0117
+  }
+ },
+ "South San Francisco": {
+  "South San Francisco Unified": {
+   "of_city": 0.9939,
+   "of_district": 0.812
+  }
+ },
+ "Woodside": {
+  "Las Lomitas Elementary": {
+   "of_city": 0.0703,
+   "of_district": 0.0319
+  },
+  "Portola Valley Elementary": {
+   "of_city": 0.1997,
+   "of_district": 0.1593
+  },
+  "Redwood City Elementary": {
+   "of_city": 0.159,
+   "of_district": 0.0084
+  },
+  "Woodside Elementary": {
+   "of_city": 0.5711,
+   "of_district": 0.9484
+  },
+  "Sequoia Union High": {
+   "of_city": 1.0,
+   "of_district": 0.0204
+  }
+ }
+}

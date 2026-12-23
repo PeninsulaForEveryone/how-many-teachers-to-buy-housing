@@ -1,0 +1,829 @@
+{
+ "meta": {
+  "price_month": "2026-11-30",
+  "rate_week": "2026-12-17",
+  "salary_year": "2024–25",
+  "home_county": "San Mateo"
+ },
+ "assumptions": {
+  "down": 0.2,
+  "share": 0.3,
+  "term_years": 30,
+  "property_tax": 0.011,
+  "insurance": 2000,
+  "rate": 0.07150000000000001
+ },
+ "cities": [
+  {
+   "name": "Atherton",
+   "house": 8774680,
+   "condo": null,
+   "pay": 79957,
+   "districts": [
+    "Las Lomitas",
+    "Menlo Park City",
+    "Redwood City",
+    "Sequoia Union High"
+   ]
+  },
+  {
+   "name": "Belmont",
+   "house": 2344906,
+   "condo": 847103,
+   "pay": 75402,
+   "districts": [
+    "Belmont-Redwood Shores",
+    "Sequoia Union High"
+   ]
+  },
+  {
+   "name": "Brisbane",
+   "house": 1261432,
+   "condo": 815784,
+   "pay": 67059,
+   "districts": [
+    "Brisbane",
+    "Jefferson Union High"
+   ]
+  },
+  {
+   "name": "Burlingame",
+   "house": 3049060,
+   "condo": 1065231,
+   "pay": 68007,
+   "districts": [
+    "Burlingame",
+    "San Mateo Union High"
+   ]
+  },
+  {
+   "name": "Colma",
+   "house": 1120050,
+   "condo": null,
+   "pay": 67222,
+   "districts": [
+    "Jefferson",
+    "Jefferson Union High",
+    "South San Francisco Unified"
+   ]
+  },
+  {
+   "name": "Daly City",
+   "house": 1146869,
+   "condo": 620073,
+   "pay": 67081,
+   "districts": [
+    "Bayshore",
+    "Brisbane",
+    "Jefferson",
+    "Jefferson Union High",
+    "South San Francisco Unified"
+   ]
+  },
+  {
+   "name": "East Palo Alto",
+   "house": 1015338,
+   "condo": 653406,
+   "pay": 76900,
+   "districts": [
+    "Ravenswood City",
+    "Sequoia Union High"
+   ]
+  },
+  {
+   "name": "Foster City",
+   "house": 2117946,
+   "condo": 947413,
+   "pay": 71183,
+   "districts": [
+    "San Mateo-Foster City",
+    "San Mateo Union High"
+   ]
+  },
+  {
+   "name": "Half Moon Bay",
+   "house": 1574661,
+   "condo": 720865,
+   "pay": 61528,
+   "districts": [
+    "Cabrillo Unified"
+   ]
+  },
+  {
+   "name": "Hillsborough",
+   "house": 5619249,
+   "condo": null,
+   "pay": 78241,
+   "districts": [
+    "Hillsborough City",
+    "San Mateo Union High"
+   ]
+  },
+  {
+   "name": "Menlo Park",
+   "house": 3172883,
+   "condo": 1262578,
+   "pay": 80566,
+   "districts": [
+    "Las Lomitas",
+    "Menlo Park City",
+    "Ravenswood City",
+    "Redwood City",
+    "Sequoia Union High"
+   ]
+  },
+  {
+   "name": "Millbrae",
+   "house": 2168316,
+   "condo": 915997,
+   "pay": 70672,
+   "districts": [
+    "Millbrae",
+    "San Mateo Union High"
+   ]
+  },
+  {
+   "name": "Pacifica",
+   "house": 1258176,
+   "condo": 878554,
+   "pay": 58686,
+   "districts": [
+    "Jefferson",
+    "Pacifica",
+    "Jefferson Union High"
+   ]
+  },
+  {
+   "name": "Portola Valley",
+   "house": 4365520,
+   "condo": null,
+   "pay": 85506,
+   "districts": [
+    "Portola Valley",
+    "Sequoia Union High"
+   ]
+  },
+  {
+   "name": "Redwood City",
+   "house": 2036731,
+   "condo": 959306,
+   "pay": 72814,
+   "districts": [
+    "Belmont-Redwood Shores",
+    "Redwood City",
+    "Sequoia Union High"
+   ]
+  },
+  {
+   "name": "San Bruno",
+   "house": 1380656,
+   "condo": 434778,
+   "pay": 70108,
+   "districts": [
+    "Millbrae",
+    "San Bruno Park",
+    "San Mateo Union High",
+    "South San Francisco Unified"
+   ]
+  },
+  {
+   "name": "San Carlos",
+   "house": 2626426,
+   "condo": 963726,
+   "pay": 74818,
+   "districts": [
+    "Belmont-Redwood Shores",
+    "Redwood City",
+    "San Carlos",
+    "Sequoia Union High"
+   ]
+  },
+  {
+   "name": "San Mateo",
+   "house": 1937963,
+   "condo": 749740,
+   "pay": 71321,
+   "districts": [
+    "Belmont-Redwood Shores",
+    "San Mateo-Foster City",
+    "San Mateo Union High",
+    "Sequoia Union High"
+   ]
+  },
+  {
+   "name": "South San Francisco",
+   "house": 1261769,
+   "condo": 706866,
+   "pay": 67889,
+   "districts": [
+    "South San Francisco Unified"
+   ]
+  },
+  {
+   "name": "Woodside",
+   "house": 4040208,
+   "condo": null,
+   "pay": 80807,
+   "districts": [
+    "Las Lomitas",
+    "Portola Valley",
+    "Redwood City",
+    "Woodside",
+    "Sequoia Union High"
+   ]
+  }
+ ],
+ "counties": [
+  {
+   "name": "Alameda",
+   "house": 1116293,
+   "condo": 573928,
+   "pay": 72064,
+   "reporting": 18,
+   "districts": 18
+  },
+  {
+   "name": "Alpine",
+   "house": 563550,
+   "condo": 414593,
+   "pay": 61587,
+   "reporting": 1,
+   "districts": 1
+  },
+  {
+   "name": "Amador",
+   "house": 409564,
+   "condo": null,
+   "pay": null,
+   "reporting": 0,
+   "districts": 1
+  },
+  {
+   "name": "Butte",
+   "house": 392339,
+   "condo": 224712,
+   "pay": 58139,
+   "reporting": 12,
+   "districts": 14
+  },
+  {
+   "name": "Calaveras",
+   "house": 418422,
+   "condo": 307875,
+   "pay": 54216,
+   "reporting": 3,
+   "districts": 4
+  },
+  {
+   "name": "Colusa",
+   "house": 364338,
+   "condo": null,
+   "pay": 58247,
+   "reporting": 4,
+   "districts": 4
+  },
+  {
+   "name": "Contra Costa",
+   "house": 804355,
+   "condo": 465756,
+   "pay": 62088,
+   "reporting": 17,
+   "districts": 18
+  },
+  {
+   "name": "Del Norte",
+   "house": 352023,
+   "condo": null,
+   "pay": 54453,
+   "reporting": 1,
+   "districts": 1
+  },
+  {
+   "name": "El Dorado",
+   "house": 644893,
+   "condo": 385045,
+   "pay": 59000,
+   "reporting": 10,
+   "districts": 15
+  },
+  {
+   "name": "Fresno",
+   "house": 408596,
+   "condo": 237444,
+   "pay": 58761,
+   "reporting": 21,
+   "districts": 32
+  },
+  {
+   "name": "Glenn",
+   "house": 351518,
+   "condo": null,
+   "pay": 56643,
+   "reporting": 7,
+   "districts": 8
+  },
+  {
+   "name": "Humboldt",
+   "house": 412521,
+   "condo": null,
+   "pay": 48957,
+   "reporting": 21,
+   "districts": 31
+  },
+  {
+   "name": "Imperial",
+   "house": 380364,
+   "condo": 256425,
+   "pay": 68891,
+   "reporting": 15,
+   "districts": 16
+  },
+  {
+   "name": "Inyo",
+   "house": 481120,
+   "condo": null,
+   "pay": 58216,
+   "reporting": 4,
+   "districts": 6
+  },
+  {
+   "name": "Kern",
+   "house": 358990,
+   "condo": 220051,
+   "pay": 59018,
+   "reporting": 36,
+   "districts": 47
+  },
+  {
+   "name": "Kings",
+   "house": 362094,
+   "condo": 232122,
+   "pay": 64154,
+   "reporting": 10,
+   "districts": 13
+  },
+  {
+   "name": "Lake",
+   "house": 296527,
+   "condo": 241258,
+   "pay": 56349,
+   "reporting": 6,
+   "districts": 6
+  },
+  {
+   "name": "Lassen",
+   "house": 229184,
+   "condo": null,
+   "pay": 50531,
+   "reporting": 8,
+   "districts": 10
+  },
+  {
+   "name": "Los Angeles",
+   "house": 905690,
+   "condo": 611656,
+   "pay": 61000,
+   "reporting": 70,
+   "districts": 79
+  },
+  {
+   "name": "Madera",
+   "house": 416273,
+   "condo": 325180,
+   "pay": 53069,
+   "reporting": 9,
+   "districts": 10
+  },
+  {
+   "name": "Marin",
+   "house": 1632899,
+   "condo": 654941,
+   "pay": 67353,
+   "reporting": 14,
+   "districts": 18
+  },
+  {
+   "name": "Mariposa",
+   "house": 378495,
+   "condo": null,
+   "pay": 54568,
+   "reporting": 1,
+   "districts": 1
+  },
+  {
+   "name": "Mendocino",
+   "house": 479153,
+   "condo": 347547,
+   "pay": 56248,
+   "reporting": 11,
+   "districts": 11
+  },
+  {
+   "name": "Merced",
+   "house": 410958,
+   "condo": 265588,
+   "pay": 66121,
+   "reporting": 16,
+   "districts": 20
+  },
+  {
+   "name": "Modoc",
+   "house": 186259,
+   "condo": null,
+   "pay": 54079,
+   "reporting": 3,
+   "districts": 3
+  },
+  {
+   "name": "Mono",
+   "house": 865550,
+   "condo": 719565,
+   "pay": 55080,
+   "reporting": 2,
+   "districts": 2
+  },
+  {
+   "name": "Monterey",
+   "house": 851944,
+   "condo": 613813,
+   "pay": 60134,
+   "reporting": 19,
+   "districts": 24
+  },
+  {
+   "name": "Napa",
+   "house": 874223,
+   "condo": 613415,
+   "pay": 72706,
+   "reporting": 3,
+   "districts": 5
+  },
+  {
+   "name": "Nevada",
+   "house": 604555,
+   "condo": 473100,
+   "pay": 58738,
+   "reporting": 5,
+   "districts": 9
+  },
+  {
+   "name": "Orange",
+   "house": 1280272,
+   "condo": 738700,
+   "pay": 62571,
+   "reporting": 29,
+   "districts": 29
+  },
+  {
+   "name": "Placer",
+   "house": 685324,
+   "condo": 427873,
+   "pay": 56473,
+   "reporting": 13,
+   "districts": 16
+  },
+  {
+   "name": "Plumas",
+   "house": 351720,
+   "condo": 398941,
+   "pay": 47167,
+   "reporting": 1,
+   "districts": 1
+  },
+  {
+   "name": "Riverside",
+   "house": 612066,
+   "condo": 439504,
+   "pay": 66297,
+   "reporting": 22,
+   "districts": 23
+  },
+  {
+   "name": "Sacramento",
+   "house": 523288,
+   "condo": 295839,
+   "pay": 58859,
+   "reporting": 13,
+   "districts": 13
+  },
+  {
+   "name": "San Benito",
+   "house": 765432,
+   "condo": 482628,
+   "pay": 64083,
+   "reporting": 9,
+   "districts": 11
+  },
+  {
+   "name": "San Bernardino",
+   "house": 549647,
+   "condo": 499724,
+   "pay": 64221,
+   "reporting": 32,
+   "districts": 33
+  },
+  {
+   "name": "San Diego",
+   "house": 991558,
+   "condo": 608943,
+   "pay": 58675,
+   "reporting": 36,
+   "districts": 42
+  },
+  {
+   "name": "San Francisco",
+   "house": 1671598,
+   "condo": 1138034,
+   "pay": 69525,
+   "reporting": 1,
+   "districts": 1
+  },
+  {
+   "name": "San Joaquin",
+   "house": 519593,
+   "condo": 248410,
+   "pay": 63314,
+   "reporting": 13,
+   "districts": 14
+  },
+  {
+   "name": "San Luis Obispo",
+   "house": 916274,
+   "condo": 597307,
+   "pay": 57312,
+   "reporting": 10,
+   "districts": 10
+  },
+  {
+   "name": "San Mateo",
+   "house": 1750733,
+   "condo": 772920,
+   "pay": 73084,
+   "reporting": 18,
+   "districts": 23
+  },
+  {
+   "name": "Santa Barbara",
+   "house": 1058201,
+   "condo": 793247,
+   "pay": 61600,
+   "reporting": 16,
+   "districts": 20
+  },
+  {
+   "name": "Santa Clara",
+   "house": 1704747,
+   "condo": 763211,
+   "pay": 78278,
+   "reporting": 28,
+   "districts": 31
+  },
+  {
+   "name": "Santa Cruz",
+   "house": 1168254,
+   "condo": 694331,
+   "pay": 57123,
+   "reporting": 10,
+   "districts": 10
+  },
+  {
+   "name": "Shasta",
+   "house": 363180,
+   "condo": 248691,
+   "pay": 54078,
+   "reporting": 19,
+   "districts": 25
+  },
+  {
+   "name": "Sierra",
+   "house": 316629,
+   "condo": null,
+   "pay": 45460,
+   "reporting": 1,
+   "districts": 1
+  },
+  {
+   "name": "Siskiyou",
+   "house": 279020,
+   "condo": 209295,
+   "pay": 55263,
+   "reporting": 14,
+   "districts": 25
+  },
+  {
+   "name": "Solano",
+   "house": 571105,
+   "condo": 312873,
+   "pay": 60694,
+   "reporting": 5,
+   "districts": 6
+  },
+  {
+   "name": "Sonoma",
+   "house": 800247,
+   "condo": 441586,
+   "pay": 63547,
+   "reporting": 27,
+   "districts": 38
+  },
+  {
+   "name": "Stanislaus",
+   "house": 462375,
+   "condo": 265122,
+   "pay": 67202,
+   "reporting": 22,
+   "districts": 24
+  },
+  {
+   "name": "Sutter",
+   "house": 430202,
+   "condo": 205416,
+   "pay": 54304,
+   "reporting": 10,
+   "districts": 12
+  },
+  {
+   "name": "Tehama",
+   "house": 312862,
+   "condo": null,
+   "pay": 54995,
+   "reporting": 13,
+   "districts": 14
+  },
+  {
+   "name": "Trinity",
+   "house": 234684,
+   "condo": null,
+   "pay": 48992,
+   "reporting": 4,
+   "districts": 9
+  },
+  {
+   "name": "Tulare",
+   "house": 359888,
+   "condo": 257653,
+   "pay": 66540,
+   "reporting": 37,
+   "districts": 43
+  },
+  {
+   "name": "Tuolumne",
+   "house": 381841,
+   "condo": null,
+   "pay": 53401,
+   "reporting": 9,
+   "districts": 12
+  },
+  {
+   "name": "Ventura",
+   "house": 895289,
+   "condo": 562938,
+   "pay": 61664,
+   "reporting": 19,
+   "districts": 19
+  },
+  {
+   "name": "Yolo",
+   "house": 615794,
+   "condo": 393493,
+   "pay": 54189,
+   "reporting": 5,
+   "districts": 5
+  },
+  {
+   "name": "Yuba",
+   "house": 413013,
+   "condo": 190801,
+   "pay": 62991,
+   "reporting": 3,
+   "districts": 5
+  }
+ ],
+ "districts": [
+  {
+   "name": "Bayshore",
+   "pay": 65704.0,
+   "fte": 23.0
+  },
+  {
+   "name": "Belmont-Redwood Shores",
+   "pay": 69896.0,
+   "fte": 220.83
+  },
+  {
+   "name": "Brisbane",
+   "pay": 67814.0,
+   "fte": 32.6
+  },
+  {
+   "name": "Burlingame",
+   "pay": 61835,
+   "fte": 163.47,
+   "url": "https://4.files.edl.io/0480/08/05/25/134216-43250557-d80c-41bc-9b26-355356c9fcf7.pdf",
+   "how": "2023–24 state filing plus the contract's 1.5% raise"
+  },
+  {
+   "name": "Cabrillo Unified",
+   "pay": 61528.0,
+   "fte": 144.8
+  },
+  {
+   "name": "Hillsborough City",
+   "pay": 77220.0,
+   "fte": 105.75
+  },
+  {
+   "name": "Jefferson",
+   "pay": 68157.0,
+   "fte": 219.83
+  },
+  {
+   "name": "Jefferson Union High",
+   "pay": 65207.0,
+   "fte": 211.97
+  },
+  {
+   "name": "Pacifica",
+   "pay": 55801,
+   "fte": 137.94,
+   "url": "https://www.edjoin.org/Home/JobPosting/2174588",
+   "how": "district job posting; schedule unchanged since 2023–24"
+  },
+  {
+   "name": "La Honda-Pescadero Unified",
+   "pay": 71359.0,
+   "fte": 23.31
+  },
+  {
+   "name": "Las Lomitas",
+   "pay": 79671,
+   "fte": 90.0,
+   "url": "https://drive.google.com/file/d/1OWyxE07DFrVcPVcMaag31NgwMtiQsOEb/view",
+   "how": "district salary schedule, July–December 2024"
+  },
+  {
+   "name": "Menlo Park City",
+   "pay": 79286.0,
+   "fte": 182.34
+  },
+  {
+   "name": "Millbrae",
+   "pay": 64110.0,
+   "fte": 100.9
+  },
+  {
+   "name": "Portola Valley",
+   "pay": 85145.0,
+   "fte": 43.11
+  },
+  {
+   "name": "Ravenswood City",
+   "pay": 70064.0,
+   "fte": 124.0
+  },
+  {
+   "name": "Redwood City",
+   "pay": 62891,
+   "fte": 372.68,
+   "how": "district salary schedule",
+   "url": "https://rcsdk8.org/sites/main/files/file-attachments/24-25_certificated_salary_schedule_0.pdf"
+  },
+  {
+   "name": "San Bruno Park",
+   "pay": 60000.0,
+   "fte": 101.65
+  },
+  {
+   "name": "San Carlos",
+   "pay": 69387.0,
+   "fte": 146.2
+  },
+  {
+   "name": "San Mateo-Foster City",
+   "pay": 65604.0,
+   "fte": 610.58
+  },
+  {
+   "name": "San Mateo Union High",
+   "pay": 82756.0,
+   "fte": 523.4
+  },
+  {
+   "name": "Sequoia Union High",
+   "pay": 86466.0,
+   "fte": 635.9
+  },
+  {
+   "name": "South San Francisco Unified",
+   "pay": 67889.0,
+   "fte": 468.15
+  },
+  {
+   "name": "Woodside",
+   "pay": 79666,
+   "fte": 40.5,
+   "url": "https://www.cde.ca.gov/ds/fd/cs/documents/j90summary2324.docx",
+   "how": "2023–24 state filing plus the contract's 6% raise"
+  }
+ ]
+}
