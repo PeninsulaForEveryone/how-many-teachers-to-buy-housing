@@ -49,6 +49,34 @@ test('every city has local pay and known districts', () => {
   }
 });
 
+test('share and search tags are complete', () => {
+  const site = 'https://peninsulaforeveryone.github.io/how-many-teachers-to-buy-housing/';
+  for (const [file, url] of [['index.html', site], ['calculator.html', site + 'calculator.html']]) {
+    const html = readFileSync(new URL('../docs/' + file, import.meta.url), 'utf8');
+    assert.ok(html.includes(`rel="canonical" href="${url}"`), file);
+    assert.ok(html.includes(`property="og:url" content="${url}"`), file);
+    assert.ok(html.includes(`property="og:image" content="${site}img.png`), file);
+    assert.ok(!html.includes('noindex'), file);
+    JSON.parse(html.match(/application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
+  }
+  const png = readFileSync(new URL('../docs/img.png', import.meta.url));
+  assert.deepEqual([png.readUInt32BE(16), png.readUInt32BE(20)], [1200, 630]);
+});
+
+test('zoning shares support what the main page says', () => {
+  const Z = JSON.parse(readFileSync(new URL('../docs/data/zoning.json', import.meta.url)));
+  const html = readFileSync(new URL('../docs/index.html', import.meta.url), 'utf8');
+  assert.deepEqual(Object.keys(Z.single_family_share), D.cities.map(c => c.name));
+  const sum = k => Object.values(Z.km2).reduce((t, c) => t + c[k], 0);
+  const single = sum('single_family_only');
+  assert.ok(Math.abs(single / (single + sum('multifamily')) - Z.all_cities) < 0.002);
+  assert.ok(html.includes(`<b>${Math.round(Z.all_cities * 100)}%</b> of residential land`));
+  // "The four most expensive towns allowed nothing but houses", with too few condos to price
+  const top = [...D.cities].sort((a, b) => b.house - a.house).slice(0, 4);
+  assert.deepEqual(top.map(c => c.name).sort(), Object.keys(Z.single_family_share).filter(n => Z.single_family_share[n] === 1).sort());
+  assert.ok(top.every(c => c.condo == null));
+});
+
 test('every place has a boundary', () => {
   assert.deepEqual(G.cities.map(f => f.name), D.cities.map(c => c.name));
   assert.deepEqual(new Set(G.counties.map(f => f.name)), new Set(D.counties.map(c => c.name)));

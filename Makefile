@@ -1,4 +1,4 @@
-.PHONY: data fetch build test serve card
+.PHONY: data fetch build test serve card zoning
 
 data: fetch build
 
@@ -7,6 +7,9 @@ fetch:
 
 build:
 	python3 -m pipeline.build
+
+zoning:          # one-time 2020 survey, so not part of data
+	python3 -m pipeline.zoning
 
 test:
 	node --test tests/*.test.mjs

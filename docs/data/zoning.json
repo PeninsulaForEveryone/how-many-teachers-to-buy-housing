@@ -1,0 +1,110 @@
+{
+ "source": "Othering & Belonging Institute, San Francisco Bay Area Residential Zoning Data (2020)",
+ "url": "https://belonging.berkeley.edu/single-family-zoning-san-francisco-bay-area",
+ "measure": "share of residentially zoned land where only single-family homes were allowed",
+ "all_cities": 0.868,
+ "single_family_share": {
+  "Atherton": 1.0,
+  "Belmont": 0.884,
+  "Brisbane": 0.839,
+  "Burlingame": 0.827,
+  "Colma": 0.877,
+  "Daly City": 0.891,
+  "East Palo Alto": 0.803,
+  "Foster City": 0.596,
+  "Half Moon Bay": 0.822,
+  "Hillsborough": 1.0,
+  "Menlo Park": 0.802,
+  "Millbrae": 0.884,
+  "Pacifica": 0.913,
+  "Portola Valley": 1.0,
+  "Redwood City": 0.62,
+  "San Bruno": 0.911,
+  "San Carlos": 0.893,
+  "San Mateo": 0.687,
+  "South San Francisco": 0.731,
+  "Woodside": 1.0
+ },
+ "km2": {
+  "Atherton": {
+   "single_family_only": 10.22,
+   "multifamily": 0.0
+  },
+  "Belmont": {
+   "single_family_only": 6.03,
+   "multifamily": 0.79
+  },
+  "Brisbane": {
+   "single_family_only": 0.94,
+   "multifamily": 0.18
+  },
+  "Burlingame": {
+   "single_family_only": 3.95,
+   "multifamily": 0.83
+  },
+  "Colma": {
+   "single_family_only": 0.07,
+   "multifamily": 0.01
+  },
+  "Daly City": {
+   "single_family_only": 8.98,
+   "multifamily": 1.09
+  },
+  "East Palo Alto": {
+   "single_family_only": 2.6,
+   "multifamily": 0.64
+  },
+  "Foster City": {
+   "single_family_only": 3.65,
+   "multifamily": 2.47
+  },
+  "Half Moon Bay": {
+   "single_family_only": 3.41,
+   "multifamily": 0.74
+  },
+  "Hillsborough": {
+   "single_family_only": 12.28,
+   "multifamily": 0.0
+  },
+  "Menlo Park": {
+   "single_family_only": 6.3,
+   "multifamily": 1.56
+  },
+  "Millbrae": {
+   "single_family_only": 5.17,
+   "multifamily": 0.68
+  },
+  "Pacifica": {
+   "single_family_only": 7.76,
+   "multifamily": 0.74
+  },
+  "Portola Valley": {
+   "single_family_only": 17.94,
+   "multifamily": 0.0
+  },
+  "Redwood City": {
+   "single_family_only": 8.51,
+   "multifamily": 5.22
+  },
+  "San Bruno": {
+   "single_family_only": 7.11,
+   "multifamily": 0.69
+  },
+  "San Carlos": {
+   "single_family_only": 6.21,
+   "multifamily": 0.74
+  },
+  "San Mateo": {
+   "single_family_only": 10.33,
+   "multifamily": 4.7
+  },
+  "South San Francisco": {
+   "single_family_only": 6.04,
+   "multifamily": 2.22
+  },
+  "Woodside": {
+   "single_family_only": 25.09,
+   "multifamily": 0.0
+  }
+ }
+}

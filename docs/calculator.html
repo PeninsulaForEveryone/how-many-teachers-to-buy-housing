@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>How Many Teachers Does It Take to Buy a Home in San Mateo County?</title>
+<meta name="description" content="See how many new teachers would have to pool their pay to buy a typical house or condo in every San Mateo County city, and how all California counties compare." />
+<link rel="canonical" href="https://peninsulaforeveryone.github.io/how-many-teachers-to-buy-housing/calculator.html" />
+<link rel="icon" type="image/svg+xml" href="icon.svg" />
+<meta name="theme-color" content="#144d3a" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://peninsulaforeveryone.github.io/how-many-teachers-to-buy-housing/calculator.html" />
+<meta property="og:site_name" content="Peninsula for Everyone" />
+<meta property="og:title" content="How many teachers does it take to buy a home in San Mateo County?" />
+<meta property="og:description" content="See how many new teachers would have to pool their pay to buy a typical house or condo in every San Mateo County city, and how all California counties compare." />
+<meta property="og:image" content="https://peninsulaforeveryone.github.io/how-many-teachers-to-buy-housing/img.png?v=3" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Our city councils banned the cheaper homes teachers need. Tell them to lift the ban. Beside it, 100 squares: 87 for residential land that allowed only houses in 2020, and 13 for land that allowed other homes." />
+<meta name="twitter:card" content="summary_large_image" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://peninsulaforeveryone.github.io/how-many-teachers-to-buy-housing/calculator.html",
+   "url": "https://peninsulaforeveryone.github.io/how-many-teachers-to-buy-housing/calculator.html",
+   "name": "How Many Teachers Does It Take to Buy a Home in San Mateo County?",
+   "description": "See how many new teachers would have to pool their pay to buy a typical house or condo in every San Mateo County city, and how all California counties compare.",
+   "inLanguage": "en",
+   "image": "https://peninsulaforeveryone.github.io/how-many-teachers-to-buy-housing/img.png",
+   "isAccessibleForFree": true,
+   "publisher": {
+    "@type": "Organization",
+    "name": "Peninsula for Everyone",
+    "url": "https://www.peninsulaforeveryone.org"
+   }
+  },
+  {
+   "@type": "Dataset",
+   "name": "New teachers needed to buy a home, by San Mateo County city and California county",
+   "description": "Typical house and condo values and starting public school teacher pay for the 20 cities and towns in San Mateo County and all 58 California counties, used to calculate how many new teachers' salaries it takes to afford a home.",
+   "url": "https://peninsulaforeveryone.github.io/how-many-teachers-to-buy-housing/calculator.html",
+   "isAccessibleForFree": true,
+   "spatialCoverage": "California, United States",
+   "creator": {
+    "@type": "Organization",
+    "name": "Peninsula for Everyone",
+    "url": "https://www.peninsulaforeveryone.org"
+   },
+   "distribution": {
+    "@type": "DataDownload",
+    "encodingFormat": "application/json",
+    "contentUrl": "https://peninsulaforeveryone.github.io/how-many-teachers-to-buy-housing/data/viz_data.json"
+   }
+  }
+ ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --brand: #1d6b50; --brand-dark: #144d3a; --brand-light: #2b8a68; --brand-faint: #e8f3ef;
+    --bg: #fff; --bg-2: #f4faf7; --text: #111b17; --text-2: #4a6358; --text-3: #5f7a6f;
+    --border: #e2efe9; --border-2: #cbe0d7; --none: #e6e8e7; --radius: 7px; --radius-lg: 11px;
+    --font: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  }
+  body { font-family: var(--font); background: var(--bg); color: var(--text); font-size: 15px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: var(--brand); }
+  button, select, input { font: inherit; color: inherit; }
+  :focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+  .p4e-header { background: var(--brand-dark); padding: 12px 24px; }
+  .p4e-header a { max-width: 960px; margin: 0 auto; display: flex; align-items: center; gap: 10px; text-decoration: none; color: #fff; font-size: 13px; font-weight: 500; }
+  .mark { width: 28px; height: 28px; background: var(--brand-light); border-radius: 6px; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 800; color: #fff; flex-shrink: 0; }
+  .page { max-width: 960px; margin: 0 auto; padding: 2rem 1rem 4rem; }
+  h1 { font-size: clamp(1.7rem, 4.4vw, 2.6rem); font-weight: 800; line-height: 1.15; letter-spacing: -.02em; max-width: 21ch; text-wrap: balance; }
+  h2 { font-size: 21px; font-weight: 700; line-height: 1.3; letter-spacing: -.01em; }
+  .people { display: flex; flex-wrap: wrap; gap: 4px; }
+  .people svg { display: block; }
+
+  .controls { position: sticky; top: 0; z-index: 5; background: var(--bg); display: flex; flex-wrap: wrap; gap: 10px 22px; align-items: center; margin: 28px 0 0; padding: 12px 0; border-bottom: 1px solid var(--border-2); font-size: 13px; }
+  .rate-note { font-size: 12px; color: var(--text-3); margin: 8px 0 32px; }
+  .rate-note a { color: inherit; }
+  h2.lead { font-size: 18px; font-weight: 600; line-height: 1.4; max-width: 60ch; text-wrap: balance; }
+  .seg { display: inline-flex; border: 1px solid var(--border-2); border-radius: 99px; padding: 2px; }
+  .seg button { border: 0; background: none; border-radius: 99px; padding: 5px 16px; cursor: pointer; font-weight: 600; color: var(--text-2); }
+  .seg button[aria-pressed=true] { background: var(--brand); color: #fff; }
+  .controls label { display: inline-flex; align-items: center; gap: 7px; color: var(--text-2); }
+  .controls select, .controls input { border: 1px solid var(--border-2); border-radius: var(--radius); padding: 4px 7px; background: #fff; color: var(--text); font-weight: 600; }
+  .controls input { width: 72px; }
+
+  section { margin-bottom: 3.5rem; }
+  .sub { color: var(--text-2); font-size: 14px; margin-top: 4px; max-width: 70ch; }
+  .split { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 24px; margin: 18px 0; align-items: start; }
+  .split > * { min-width: 0; }
+  .map svg { width: 100%; height: auto; display: block; }
+  .map path.area { stroke: #fff; stroke-width: 1; cursor: pointer; outline: none; }
+  .map path.area:hover, .map path.area:focus-visible { stroke: var(--text); stroke-width: 1.5; }
+  .map path.sel { fill: none; stroke: var(--text); stroke-width: 2.5; pointer-events: none; }
+  .map text { font-weight: 700; text-anchor: middle; dominant-baseline: central; pointer-events: none; }
+  .legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12px; color: var(--text-2); margin-top: 10px; }
+  .legend span { display: inline-flex; align-items: center; gap: 5px; }
+  .legend i { width: 13px; height: 13px; border-radius: 3px; }
+  .card { background: var(--bg-2); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 20px; }
+  .card h3 { font-size: 16px; font-weight: 700; line-height: 1.3; }
+  .card .big { font-size: 46px; font-weight: 800; line-height: 1.1; letter-spacing: -.02em; margin-top: 6px; }
+  .card .big small { font-size: 15px; font-weight: 600; letter-spacing: 0; color: var(--text-2); }
+  .card .people { margin: 10px 0 14px; }
+  .kv { display: flex; justify-content: space-between; gap: 12px; padding: 6px 0; border-top: 1px solid var(--border-2); font-size: 13px; }
+  .kv span { color: var(--text-2); }
+  .kv b { font-weight: 600; text-align: right; }
+
+  .table-wrap { overflow-x: auto; }
+  .scroll { max-height: 560px; overflow: auto; border: 1px solid var(--border-2); border-radius: var(--radius-lg); }
+  table { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 13px; font-variant-numeric: tabular-nums; }
+  th { text-align: right; padding: 8px 10px; border-bottom: 1px solid var(--border-2); font-size: 12px; font-weight: 600; white-space: nowrap; background: var(--bg); color: var(--text-2); }
+  .scroll th { position: sticky; top: 0; z-index: 1; }
+  th button { border: 0; background: none; cursor: pointer; font-weight: 600; color: inherit; padding: 2px 0; }
+  th[aria-sort=ascending] button::after { content: ' ↑'; } th[aria-sort=descending] button::after { content: ' ↓'; }
+  th[aria-sort] { color: var(--text); }
+  td { padding: 8px 10px; border-bottom: 1px solid var(--border); text-align: right; white-space: nowrap; }
+  tr:last-child td { border-bottom: 0; }
+  th.l, td.l { text-align: left; }
+  td.l button { border: 0; background: none; cursor: pointer; font-weight: 600; text-align: left; }
+  td.l button:hover { text-decoration: underline; }
+  tbody tr:hover td { background: var(--bg-2); }
+  tbody tr.on td { background: var(--brand-faint); }
+  .bar { display: flex; align-items: center; gap: 8px; min-width: 130px; }
+  .bar i { height: 9px; border-radius: 0 4px 4px 0; background: var(--brand-light); }
+  .muted { color: var(--text-3); }
+  .why { font-size: 12px; }
+  .rk { width: 34px; color: var(--text-3); }
+
+  .tip { position: fixed; z-index: 20; pointer-events: none; background: #fff; border: 1px solid var(--border-2); border-radius: var(--radius); padding: 7px 11px; font-size: 12px; line-height: 1.5; box-shadow: 0 4px 12px rgba(0,0,0,.15); }
+  .tip b { display: block; font-size: 13px; }
+  .method { border-top: 1px solid var(--border-2); padding-top: 1.75rem; }
+  .method p, .method li { font-size: 14px; color: var(--text-2); max-width: 74ch; margin-top: .6rem; }
+  .method ul { padding-left: 1.2rem; }
+  details { margin-top: 1rem; } summary { cursor: pointer; font-weight: 600; font-size: 14px; }
+  details table { max-width: 640px; margin-top: 8px; } details td { white-space: normal; }
+  .kv b { overflow-wrap: anywhere; }
+  footer { border-top: 1px solid var(--border-2); padding-top: 1.25rem; font-size: 13px; color: var(--text-2); display: flex; gap: 12px; align-items: center; }
+  .error { margin-top: 1rem; padding: 1rem; background: #fdecea; color: #8b1f1f; border-radius: var(--radius); }
+  @media (max-width: 720px) {
+    .split { grid-template-columns: minmax(0, 1fr); }
+    .controls { position: static; }
+    .bar { min-width: 90px; }
+  }
+</style>
+</head>
+<body>
+<header class="p4e-header">
+  <a href="https://www.peninsulaforeveryone.org"><span class="mark" aria-hidden="true">P</span>Peninsula for Everyone</a>
+</header>
+<main class="page">
+  <p style="margin-bottom:14px"><a href="./">← Our city councils banned the cheaper homes teachers need</a></p>
+  <h1 id="headline">How many teachers does it take to buy a home in San Mateo County?</h1>
+  <noscript><p>The maps and tables need JavaScript. The <a href="data/viz_data.json">data</a> is also available to download.</p></noscript>
+  <p id="load-error" class="error" hidden></p>
+
+  <div class="controls" id="controls">
+    <div class="seg" role="group" aria-label="Home type">
+      <button type="button" data-kind="house">House</button><button type="button" data-kind="condo">Condo</button>
+    </div>
+    <label>Down payment <select id="down"><option value="0.2">20%</option><option value="0.3">30%</option><option value="0.4">40%</option><option value="0.5">50%</option></select></label>
+    <label>Share of pay spent on housing <select id="share"><option value="0.3">30%</option><option value="0.35">35%</option><option value="0.4">40%</option><option value="0.45">45%</option><option value="0.5">50%</option></select></label>
+    <label>Mortgage rate <input id="rate" type="number" min="0" max="15" step="0.05" aria-describedby="rate-note" />%</label>
+  </div>
+  <p class="rate-note" id="rate-note"></p>
+
+  <section id="cities" aria-labelledby="cities-lead">
+    <h2 class="lead" id="cities-lead"></h2>
+    <p class="sub" id="cities-sub"></p>
+    <div class="split"><div class="map" id="cities-map"></div><div class="card" id="cities-card" aria-live="polite"></div></div>
+    <div class="table-wrap" id="cities-table"></div>
+  </section>
+
+  <section id="counties">
+    <h2 id="counties-title"></h2>
+    <p class="sub" id="counties-sub"></p>
+    <div class="split"><div class="map" id="counties-map"></div><div class="card" id="counties-card" aria-live="polite"></div></div>
+    <div class="scroll" id="counties-table" tabindex="0" role="region" aria-label="All California counties"></div>
+  </section>
+
+  <section class="method" id="method"></section>
+  <footer><span class="mark" aria-hidden="true">P</span><span>Peninsula for Everyone is a grassroots network saying yes to homes, transit, and equitable neighborhoods.
+    <a href="https://github.com/PeninsulaForEveryone/how-many-teachers-to-buy-housing">Code and data</a></span></footer>
+</main>
+<div class="tip" id="tip" hidden></div>
+
+<script type="module">
+import { afford, rank } from './model.js';
+
+const $ = id => document.getElementById(id);
+const usd = n => '$' + Math.round(n).toLocaleString('en-US');
+const price = n => n == null ? '–' : n >= 1e6 ? '$' + (n / 1e6).toFixed(2) + 'M' : '$' + Math.round(n / 1000) + 'K';
+const one = n => n.toFixed(1);
+const pct = n => +(n * 100).toFixed(2) + '%';
+const ordinal = n => n + (n % 100 > 10 && n % 100 < 14 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] || 'th');
+const longDate = iso => new Date(iso + 'T12:00').toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
+
+// One scale for both maps, so a color means the same thing in each.
+const BINS = [[2, '#8ac2ab'], [3, '#62ad8f'], [4, '#3b9274'], [6, '#1f7559'], [10, '#125741'], [Infinity, '#052f22']];
+const bin = t => BINS.findIndex(([max]) => t < max);
+const color = t => t == null ? 'var(--none)' : BINS[bin(t)][1];
+
+const [D, G] = await Promise.all(['data/viz_data.json', 'data/boundaries.json'].map(u =>
+  fetch(u).then(r => { if (!r.ok) throw new Error(`${u}: HTTP ${r.status}`); return r.json(); })))
+  .catch(e => { $('load-error').hidden = false; $('load-error').textContent = 'Could not load the data. ' + e.message; throw e; });
+
+const HOME = D.meta.home_county;
+const home = D.counties.find(c => c.name === HOME);
+const DEFAULTS = { kind: 'house', down: D.assumptions.down, share: D.assumptions.share, rate: D.assumptions.rate, city: HOME, county: HOME };
+const q = new URLSearchParams(location.search);
+const state = { ...DEFAULTS };
+if (q.get('kind') === 'condo') state.kind = 'condo';
+for (const k of ['down', 'share']) if ([...$(k).options].some(o => +o.value === +q.get(k))) state[k] = +q.get(k);
+if (q.has('rate') && +q.get('rate') >= 0 && +q.get('rate') <= 15) state.rate = +q.get('rate') / 100;
+if (D.cities.some(c => c.name === q.get('city'))) state.city = q.get('city');
+if (D.counties.some(c => c.name === q.get('county'))) state.county = q.get('county');
+
+const kindWord = () => state.kind === 'house' ? 'house' : 'condo';
+const calc = (r, pay, kind = state.kind) => afford(r[kind], pay, { ...D.assumptions, down: state.down, share: state.share, rate: state.rate });
+
+const LAYERS = {
+  cities: { rows: D.cities, pay: r => r.pay, sel: 'city', label: n => n, sort: { key: null, dir: 1 } },
+  counties: { rows: D.counties, pay: r => r.pay, sel: 'county', label: n => n + ' County', sort: { key: null, dir: 1 } },
+};
+const teachers = (L, r, kind) => calc(r, L.pay(r), kind)?.teachers ?? null;
+
+// ── Pictogram: the last figure is cut to the fraction ──
+const PERSON = 'M10 0a5 5 0 1 1 0 10a5 5 0 1 1 0-10zM3 12h14a3 3 0 0 1 3 3v11h-4v14H4V26H0V15a3 3 0 0 1 3-3z';
+function people(n, h) {
+  let out = '';
+  for (let i = 0; i < Math.ceil(n - 0.05); i++) {
+    const f = Math.min(1, n - i);
+    out += `<svg width="${h / 2}" height="${h}" viewBox="0 0 20 40" aria-hidden="true"><path d="${PERSON}" fill="#cfe0d8"/><path d="${PERSON}" fill="#1d6b50" style="clip-path:inset(0 ${(1 - f) * 100}% 0 0)"/></svg>`;
+  }
+  return out;
+}
+
+// ── Maps ──
+function projector(rings, width, pad) {
+  const pts = rings.flat(), xs = pts.map(p => p[0]), ys = pts.map(p => p[1]);
+  const [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
+  const k = Math.cos((y0 + y1) / 2 * Math.PI / 180), s = (width - 2 * pad) / ((x1 - x0) * k);
+  return { height: Math.round((y1 - y0) * s + 2 * pad), at: ([x, y]) => [pad + (x - x0) * k * s, pad + (y1 - y) * s] };
+}
+const pathOf = (rings, at) => rings.map(r => 'M' + r.map(p => at(p).map(v => v.toFixed(1)).join(' ')).join('L') + 'Z').join('');
+
+// Label anchor: the grid point farthest from any edge, counting holes, within the largest ring's box.
+function anchor(rings, at) {
+  const area = r => Math.abs(r.reduce((a, p, i) => { const n = r[(i + 1) % r.length]; return a + p[0] * n[1] - n[0] * p[1]; }, 0));
+  const all = rings.map(r => r.map(at)), R = [...all].sort((a, b) => area(b) - area(a))[0];
+  const xs = R.map(p => p[0]), ys = R.map(p => p[1]), N = 32;
+  const [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
+  let best = [0, 0, -1];
+  for (let i = 1; i < N; i++) for (let j = 1; j < N; j++) {
+    const x = x0 + (x1 - x0) * i / N, y = y0 + (y1 - y0) * j / N;
+    let inside = false, d = Infinity;
+    for (const Q of all) for (let a = 0, b = Q.length - 1; a < Q.length; b = a++) {
+      const [ax, ay] = Q[a], [bx, by] = Q[b];
+      if ((ay > y) !== (by > y) && x < (bx - ax) * (y - ay) / (by - ay) + ax) inside = !inside;
+      const l = (bx - ax) ** 2 + (by - ay) ** 2, t = l ? Math.max(0, Math.min(1, ((x - ax) * (bx - ax) + (y - ay) * (by - ay)) / l)) : 0;
+      d = Math.min(d, Math.hypot(x - ax - t * (bx - ax), y - ay - t * (by - ay)));
+    }
+    if (inside && d > best[2]) best = [x, y, d];
+  }
+  return best;
+}
+
+const WIDTH = 540, shapes = {};
+{
+  const cityView = projector(G.cities.flatMap(f => f.rings), WIDTH, 14);
+  const stateView = projector(G.counties.flatMap(f => f.rings), WIDTH, 8);
+  const shape = ({ height, at }, list) => ({ height, items: list.map(f => ({ name: f.name, d: pathOf(f.rings, at), spot: anchor(f.rings, at) })) });
+  shapes.cities = { ...shape(cityView, G.cities), under: pathOf(G.outline, cityView.at) };
+  shapes.counties = shape(stateView, G.counties);
+}
+
+function drawMap(id) {
+  const L = LAYERS[id], S = shapes[id], by = new Map(L.rows.map(r => [r.name, r]));
+  let areas = '', labels = '', sel = '';
+  for (const s of S.items) {
+    const t = teachers(L, by.get(s.name));
+    areas += `<path class="area" data-name="${s.name}" d="${s.d}" fill="${color(t)}" fill-rule="evenodd"/>`;
+    if (s.name === state[L.sel]) sel = `<path class="sel" d="${s.d}"/>`;
+    if (id === 'cities' && t != null && s.spot[2] > 7)
+      labels += `<text x="${s.spot[0].toFixed(1)}" y="${s.spot[1].toFixed(1)}" font-size="${s.spot[2] > 13 ? 14 : 11}" fill="${bin(t) > 1 ? '#fff' : '#111b17'}">${one(t)}</text>`;
+  }
+  const used = new Set(L.rows.map(r => teachers(L, r)).map(t => t == null ? -1 : bin(t)));
+  const names = BINS.map(([m], i) => i === 0 ? 'Under 2' : m === Infinity ? '10 or more' : `${BINS[i - 1][0]} to ${m}`);
+  $(id + '-map').innerHTML =
+    `<svg viewBox="0 0 ${WIDTH} ${S.height}" role="img" aria-label="Map of new teachers’ salaries needed to buy a ${kindWord()}; the table below has every value">` +
+    (S.under ? `<path d="${S.under}" fill="#f1f4f2" stroke="#d5dfda"/>` : '') + areas + sel + labels + '</svg>' +
+    `<div class="legend"><span>Salaries needed:</span>` + names.map((n, i) => used.has(i) ? `<span><i style="background:${BINS[i][1]}"></i>${n}</span>` : '').join('') +
+    (used.has(-1) ? '<span><i style="background:var(--none)"></i>No data</span>' : '') + '</div>';
+}
+
+// ── Detail card ──
+function drawCard(id) {
+  const L = LAYERS[id], r = L.rows.find(x => x.name === state[L.sel]), pay = L.pay(r), a = calc(r, pay);
+  const ranks = rank(L.rows, x => teachers(L, x)), kv = (k, v) => `<div class="kv"><span>${k}</span><b>${v}</b></div>`;
+  let html = `<h3>${L.label(r.name)}</h3>`;
+  if (!a) html += `<p class="sub">${r[state.kind] == null ? `${id === 'cities' ? 'There are too few condos here for Zillow to publish a typical value' : 'Zillow publishes no condo value here'}. The typical house is ${price(r.house)}.` : 'No school district here reported its salary schedule to the state.'}</p>`;
+  else html += `<div class="big">${one(a.teachers)} <small>salaries to buy a ${kindWord()}</small></div>
+    <div class="people">${people(a.teachers, 34)}</div>` +
+    kv('Affordability rank', `${ordinal(ranks.get(r.name))} of ${ranks.size}`) +
+    kv(`Typical ${kindWord()}`, price(r[state.kind])) +
+    kv('Monthly cost', usd(a.monthly)) +
+    kv('Income needed', usd(a.income)) +
+    kv('Starting teacher pay', usd(pay)) +
+    kv('Down payment', `${price(a.down)} (${one(a.downYears)} years' pay)`) +
+    (id === 'counties' ? kv('Districts reporting pay', `${r.reporting} of ${r.districts}`) : kv('School districts', r.districts.join(', ')));
+  $(id + '-card').innerHTML = html;
+}
+
+// ── Tables ──
+// The five towns without a value each have under 100 owner-occupied attached or multi-unit homes
+// (ACS 2024 5-year, B25032). The counties were not checked, so their note only says what is missing.
+const NO_CONDO = { cities: 'Too few condos', counties: 'No Zillow value' };
+function drawTable(id) {
+  const L = LAYERS[id], key = L.sort.key ?? state.kind;
+  const val = (r, k) => k === 'name' ? r.name : k === 'pay' ? r.pay : k.endsWith('$') ? r[k.slice(0, -1)] : teachers(L, r, k);
+  const ranks = rank(L.rows, r => teachers(L, r));
+  const rows = [...L.rows].sort((a, b) => {
+    const x = val(a, key), y = val(b, key);
+    if (x == null || y == null) return (x == null) - (y == null) || a.name.localeCompare(b.name);
+    return L.sort.dir * (typeof x === 'string' ? x.localeCompare(y) : x - y);
+  });
+  const max = Math.max(...L.rows.map(r => teachers(L, r) ?? 0)), other = state.kind === 'house' ? 'condo' : 'house';
+  const title = { house: 'Salaries to buy a house', condo: 'Salaries to buy a condo' };
+  const cols = [['name', id === 'cities' ? 'City' : 'County', 'l'], [state.kind, title[state.kind], 'l'], [other, title[other], ''],
+    ['house$', 'House', ''], ['condo$', 'Condo', ''], ['pay', 'Starting pay', '']];
+  $(id + '-table').innerHTML = `<table><thead><tr><th class="l rk"></th>` + cols.map(([k, t, c]) =>
+    `<th class="${c}" scope="col"${k === key ? ` aria-sort="${L.sort.dir < 0 ? 'descending' : 'ascending'}"` : ''}><button type="button" data-sort="${k}">${t}</button></th>`).join('') +
+    '</tr></thead><tbody>' + rows.map(r => {
+      const t = teachers(L, r), o = teachers(L, r, other), note = x => `<span class="muted why">${x}</span>`;
+      const why = k => note(r[k] == null ? NO_CONDO[id] : 'No pay data');
+      return `<tr class="${r.name === state[L.sel] ? 'on' : ''}"><td class="l rk">${ranks.get(r.name) ?? ''}</td>
+        <td class="l"><button type="button" data-name="${r.name}">${r.name}</button></td>
+        <td class="l">${t == null ? why(state.kind) : `<div class="bar"><i style="width:${(t / max * 90).toFixed(1)}px"></i>${one(t)}</div>`}</td>
+        <td>${o == null ? why(other) : one(o)}</td><td>${price(r.house)}</td><td>${r.condo == null ? note(NO_CONDO[id]) : price(r.condo)}</td>
+        <td>${r.pay == null ? note('Not reported') : usd(r.pay)}</td></tr>`;
+    }).join('') + '</tbody></table>';
+}
+
+// ── Words ──
+function drawText() {
+  const a = calc(home, home.pay), k = kindWord();
+  $('headline').textContent = `It takes ${one(a.teachers)} new teachers’ salaries to buy a ${k} in San Mateo County`;
+
+  const C = LAYERS.cities, missing = C.rows.filter(r => teachers(C, r) == null).length;
+  $('cities-lead').textContent = `New teachers’ salaries needed to buy a typical ${k} in each city, using starting pay in its school districts.`;
+  $('cities-sub').textContent = missing ? `${missing} towns have too few condos for Zillow to publish a value.` : '';
+
+  const S = LAYERS.counties, ranks = rank(S.rows, r => teachers(S, r)), n = ranks.get(HOME), order = [...ranks.keys()];
+  $('counties-title').textContent = `San Mateo County ranks ${ordinal(n)} of ${ranks.size} California counties for affordability`;
+  const near = order.filter(c => c !== HOME && Math.abs(teachers(S, S.rows.find(r => r.name === c)) - a.teachers) < 0.1);
+  $('counties-sub').textContent = `Each county's typical ${k} against its own teachers' starting pay.` +
+    (near.length ? ` San Mateo is within a tenth of a teacher of ${new Intl.ListFormat('en').format(near)}, so treat them as tied.` : '');
+}
+
+function drawMethod() {
+  const A = D.assumptions, M = D.meta, filled = D.districts.filter(d => d.how).map(d => d.name);
+  const noPay = D.counties.filter(c => c.pay == null).map(c => c.name + ' County');
+  $('method').innerHTML = `<h2>How this is calculated</h2>
+  <p>The monthly cost is a ${A.term_years}-year fixed mortgage, property tax at ${pct(A.property_tax)} of the price, and ${usd(A.insurance)} a year for insurance. Dividing the yearly cost by the share of pay spent on housing gives the income needed. Dividing that by a new teacher's salary gives the number of teachers.</p>
+  <ul>
+    <li><b>Home prices</b> are the <a href="https://www.zillow.com/research/data/">Zillow Home Value Index</a> for ${new Date(M.price_month + 'T12:00').toLocaleDateString('en-US', { month: 'long', year: 'numeric' })}. It estimates the value of a typical home in the middle third of the market, including homes that haven't sold, so it differs from a median sale price.</li>
+    <li><b>Starting pay</b> is the lowest salary on each district's ${M.salary_year} teacher schedule, from the <a href="https://www.cde.ca.gov/ds/fd/cs/">California Department of Education (Form J-90)</a>, averaged with larger staffs counting more. It is the newest year published. Raises since then lower the number of teachers, sometimes by a lot: Burlingame's lowest salary for a credentialed teacher rose to $84,124 in 2026.</li>
+    <li><b>City pay</b> averages the elementary, high school, and unified districts that serve the city, weighted by staff and by where each district's residents live.</li>
+    <li>In some districts the lowest salary is for interns or teachers without a full credential.</li>
+    <li>Reporting to the state is voluntary. ${new Intl.ListFormat('en').format(filled)} did not report, so their pay comes from district documents and earlier filings, linked in the table below. Those five count toward the city figures but not the county ranking, which uses only state filings for every county. Including them would lower San Mateo County's average pay from ${usd(home.pay)} to ${usd(D.districts.reduce((t, d) => t + d.pay * d.fte, 0) / D.districts.reduce((t, d) => t + d.fte, 0))}.${noPay.length ? ` ${new Intl.ListFormat('en').format(noPay)} has no pay data, so it is unranked.` : ''}</li>
+    <li><b>The mortgage rate</b> starts at ${pct(A.rate)}, the national average from <a href="https://www.freddiemac.com/pmms">Freddie Mac</a> for the week of ${longDate(M.rate_week)}. That survey covers standard-size loans. Many houses here need a larger “jumbo” loan, whose rate can be higher or lower.</li>
+    <li>Condo association dues, repairs, and saving for the down payment are left out. Dues would raise the condo numbers. Property tax and insurance are flat assumptions, the same everywhere.</li>
+  </ul>
+  <details><summary>Starting pay in each San Mateo County school district</summary>
+  <table><thead><tr><th class="l" scope="col">District</th><th scope="col">Lowest salary, ${M.salary_year}</th></tr></thead><tbody>` +
+    [...D.districts].sort((a, b) => (b.pay ?? 0) - (a.pay ?? 0)).map(d => `<tr><td class="l">${d.name}</td><td>${d.pay == null ? '<span class="muted">Not reported</span>' : usd(d.pay)}${d.how ? `<br><a href="${d.url}">${d.how}</a>` : ''}</td></tr>`).join('') + '</tbody></table></details>';
+}
+
+function render() {
+  document.querySelectorAll('[data-kind]').forEach(b => b.setAttribute('aria-pressed', b.dataset.kind === state.kind));
+  drawText();
+  for (const id of ['cities', 'counties']) { drawMap(id); drawCard(id); drawTable(id); }
+  const p = new URLSearchParams();
+  for (const k in DEFAULTS) if (state[k] !== DEFAULTS[k]) p.set(k, k === 'rate' ? +(state.rate * 100).toFixed(2) : state[k]);
+  history.replaceState(null, '', (p.size ? '?' + p : location.pathname) + location.hash);
+}
+
+// ── Events ──
+$('controls').addEventListener('click', e => {
+  const k = e.target.dataset.kind;
+  if (k) { state.kind = k; for (const L of Object.values(LAYERS)) L.sort = { key: null, dir: 1 }; render(); }
+});
+for (const k of ['down', 'share']) { $(k).value = state[k]; $(k).addEventListener('change', e => { state[k] = +e.target.value; render(); }); }
+$('rate').value = +(state.rate * 100).toFixed(2);
+$('rate').addEventListener('input', e => { if (e.target.value !== '' && e.target.checkValidity() | e.target.validity.stepMismatch && +e.target.value >= 0 && +e.target.value <= 15) { state.rate = +e.target.value / 100; render(); } });
+
+for (const id of ['cities', 'counties']) {
+  const L = LAYERS[id];
+  $(id).addEventListener('click', e => {
+    const s = e.target.closest('[data-sort]'), n = e.target.closest('[data-name]');
+    if (s) {
+      const k = s.dataset.sort, cur = L.sort.key ?? state.kind;
+      L.sort = { key: k, dir: k === cur ? -L.sort.dir : ['name', 'house', 'condo'].includes(k) ? 1 : -1 };
+      drawTable(id);
+      $(id + '-table').querySelector(`[data-sort="${k}"]`).focus();
+    } else if (n) {
+      const top = $(id + '-table').scrollTop, fromTable = n.tagName === 'BUTTON';
+      state[L.sel] = n.dataset.name; $('tip').hidden = true; render();
+      $(id + '-table').scrollTop = top;
+      if (fromTable) $(id + '-table').querySelector(`[data-name="${n.dataset.name}"]`).focus({ preventScroll: true });
+    }
+  });
+  const map = $(id + '-map'), tip = $('tip');
+  map.addEventListener('pointermove', e => {
+    const n = e.target.dataset?.name;
+    if (!n || e.pointerType === 'touch') { tip.hidden = true; return; }
+    const r = L.rows.find(x => x.name === n), t = teachers(L, r);
+    tip.innerHTML = `<b>${L.label(n)}</b>${t == null ? 'No data' : `${one(t)} teachers · ${price(r[state.kind])} ${kindWord()}`}`;
+    tip.hidden = false;
+    tip.style.left = Math.min(e.clientX + 14, innerWidth - tip.offsetWidth - 8) + 'px';
+    tip.style.top = e.clientY + 14 + 'px';
+  });
+  map.addEventListener('pointerleave', () => { tip.hidden = true; });
+}
+drawMethod();
+$('rate-note').innerHTML = `${pct(D.assumptions.rate)} was the average U.S. rate for a 30-year fixed mortgage in the week of ${longDate(D.meta.rate_week)}, according to <a href="https://www.freddiemac.com/pmms">Freddie Mac's weekly survey</a>.`;
+render();
+{ // The county list is long: open it at the selected county.
+  const box = $('counties-table'), row = box.querySelector('tr.on');
+  box.scrollTop = row.offsetTop - box.clientHeight / 2;
+}
+if (location.hash) document.querySelector(location.hash)?.scrollIntoView();
+</script>
+</body>
+</html>
